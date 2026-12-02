@@ -1,0 +1,20 @@
+{
+  "name": "Poly Haven HDRI aarfontein dawn 2",
+  "url": "https://polyhaven.com/a/aarfontein_dawn_2",
+  "author": "Poly Haven",
+  "license": "CC0",
+  "attr": "Poly Haven HDRI aarfontein dawn 2 (https://polyhaven.com/a/aarfontein_dawn_2), Poly Haven, CC0",
+  "date": "2026-12-02",
+  "tags": [
+    "hdri",
+    "environment",
+    "polyhaven",
+    "cc0",
+    "1k"
+  ],
+  "preview": "preview.png",
+  "notes": "Poly Haven 1K HDR 환경맵 (CC0, polyhaven.com/license). 1K .hdr 원본 그대로.",
+  "zip": "aarfontein_dawn_2_1k.hdr",
+  "file": "polyhaven-hdri-aarfontein-dawn-2/aarfontein_dawn_2_1k.hdr",
+  "kind": "HDRI"
+}
