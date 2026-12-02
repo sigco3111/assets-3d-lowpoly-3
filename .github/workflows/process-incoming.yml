@@ -37,10 +37,20 @@ jobs:
                   print("OVER25", slug, size); continue
               zf = zipfile.ZipFile(z)
               prev = [n for n in zf.namelist() if os.path.basename(n).lower().startswith("preview") and n.lower().endswith((".png",".jpg",".jpeg"))]
-              if not prev:
+              data = None
+              if prev:
+                  data = zf.read(prev[0])
+              else:
+                  vid = [n for n in zf.namelist() if n.lower().endswith((".mp4", ".mov", ".webm", ".gif"))]
+                  if vid:
+                      open("/tmp/prev_video", "wb").write(zf.read(vid[0]))
+                      subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.5", "-i", "/tmp/prev_video", "-frames:v", "1", "/tmp/prev_frame.png"], check=False)
+                      if os.path.isfile("/tmp/prev_frame.png"):
+                          data = open("/tmp/prev_frame.png", "rb").read()
+              if data is None:
                   print("NO-PREVIEW", slug); continue
               os.makedirs(slug, exist_ok=True)
-              im = Image.open(io.BytesIO(zf.read(prev[0]))).convert("RGBA")
+              im = Image.open(io.BytesIO(data)).convert("RGBA")
               for side in (1024, 512, 256):
                   im2 = im.copy(); im2.thumbnail((side, side)); im2.save(f"{slug}/preview.png", optimize=True)
                   if os.path.getsize(f"{slug}/preview.png") <= 1024 * 1024: break
