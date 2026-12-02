@@ -1,0 +1,61 @@
+name: tmp-fetch-assets-a2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: fetch ambientcg packs and release zips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install pillow
+          python3 - <<'PY'
+          import json, os, io, subprocess, urllib.request
+          from PIL import Image
+          UA = {'User-Agent': 'Mozilla/5.0'}
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=300).read()
+          IDS = ['Bricks106A','Bricks106B','Bricks107A','Bricks107B','Bricks108A','Bricks108B','Bricks109A','Bricks109B','Bricks110A','Bricks110B','Bricks111A','Bricks111B','Bricks112A','Bricks112B','Clay007','Clay008']
+          api = json.loads(get('https://ambientcg.com/api/v2/full_json?id=' + ','.join(IDS) + '&include=downloadData,imageData'))
+          by = {a['assetId']: a for a in api['foundAssets']}
+          for aid in IDS:
+              low = aid.lower()
+              slug = 'ambientcg-' + low
+              zipname = 'ambientcg-' + low + '.zip'
+              os.makedirs(slug, exist_ok=True)
+              a = by[aid]
+              z = get('https://ambientcg.com/get?file=' + aid + '_1K-JPG.zip')
+              assert len(z) > 1000000, aid
+              zp = os.path.join('/tmp', zipname)
+              open(zp, 'wb').write(z)
+              tag = 'pack-' + slug
+              subprocess.run(['gh', 'release', 'create', tag, zp, '--repo', 'sigco3111/assets-3d-lowpoly-3', '--title', tag, '--notes', 'ambientCG 1K-JPG CC0 pack ' + aid], check=True)
+              png = get(a['previewImage']['512-PNG'])
+              im = Image.open(io.BytesIO(png)).convert('RGB')
+              im.thumbnail((512, 512))
+              pp = os.path.join(slug, 'preview.png')
+              im.save(pp, optimize=True)
+              assert os.path.getsize(pp) <= 1048576, aid
+              title = 'ambientCG ' + aid
+              meta = {'name': title, 'url': 'https://ambientcg.com/a/' + aid, 'author': 'ambientCG', 'license': 'CC0', 'attr': title + ' by ambientCG (https://ambientcg.com/a/' + aid + '), CC0', 'date': '2026-12-02', 'tags': ['texture', 'ambientcg', 'pbr', 'cc0', '1k'], 'preview': 'preview.png', 'notes': 'ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.', 'zip': zipname, 'file': 'release:' + tag + '/' + zipname, 'kind': '3D 모델'}
+              open(os.path.join(slug, 'meta.json'), 'w', encoding='utf-8').write(json.dumps(meta, ensure_ascii=False, indent=2) + '\n')
+              os.remove(zp)
+              print('ok', slug)
+          PY
+      - name: commit ambientcg folders
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ambientcg-*/meta.json ambientcg-*/preview.png
+          git commit -m "tmp fetch: ambientcg packs" || echo "nothing to commit"
+          git push

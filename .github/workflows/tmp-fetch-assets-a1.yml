@@ -1,0 +1,55 @@
+name: tmp-fetch-assets-a1
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: fetch polyhaven hdri packs
+        run: |
+          pip install pillow
+          python3 - <<'PY'
+          import json, os, io, urllib.request
+          from PIL import Image
+          UA = {'User-Agent': 'Mozilla/5.0'}
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180).read()
+          KEYS = ['abandoned_games_room_01','abandoned_games_room_02','abandoned_garage','abandoned_greenhouse','abandoned_hall_01']
+          for k in KEYS:
+              slug = 'polyhaven-hdri-' + k.replace('_', '-')
+              os.makedirs(slug, exist_ok=True)
+              info = json.loads(get('https://api.polyhaven.com/files/' + k))
+              url = info['hdri']['1k']['hdr']['url']
+              fname = os.path.basename(url)
+              hdr = get(url)
+              assert len(hdr) > 100000, k
+              with open(os.path.join(slug, fname), 'wb') as fh:
+                  fh.write(hdr)
+              png = get('https://cdn.polyhaven.com/asset_img/thumbs/%s.png?width=512&height=512' % k)
+              im = Image.open(io.BytesIO(png)).convert('RGB')
+              im.thumbnail((512, 512))
+              pp = os.path.join(slug, 'preview.png')
+              im.save(pp, optimize=True)
+              assert os.path.getsize(pp) <= 1048576, k
+              title = 'Poly Haven HDRI ' + k.replace('_', ' ')
+              meta = {'name': title, 'url': 'https://polyhaven.com/a/' + k, 'author': 'Poly Haven', 'license': 'CC0', 'attr': title + ' (https://polyhaven.com/a/' + k + '), Poly Haven, CC0', 'date': '2026-12-02', 'tags': ['hdri', 'environment', 'polyhaven', 'cc0', '1k'], 'preview': 'preview.png', 'notes': 'Poly Haven 1K HDR 환경맵 (CC0, polyhaven.com/license). 1K .hdr 원본 그대로.', 'zip': fname, 'file': slug + '/' + fname, 'kind': 'HDRI'}
+              with open(os.path.join(slug, 'meta.json'), 'w', encoding='utf-8') as fh:
+                  fh.write(json.dumps(meta, ensure_ascii=False, indent=2) + '\n')
+              print('ok', slug)
+          PY
+      - name: commit hdri packs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A polyhaven-hdri-abandoned-games-room-01 polyhaven-hdri-abandoned-games-room-02 polyhaven-hdri-abandoned-garage polyhaven-hdri-abandoned-greenhouse polyhaven-hdri-abandoned-hall-01
+          git commit -m "tmp fetch: polyhaven hdri packs" || echo "nothing to commit"
+          git push
