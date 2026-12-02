@@ -1,0 +1,20 @@
+{
+  "name": "ambientCG Bricks109A",
+  "url": "https://ambientcg.com/a/Bricks109A",
+  "author": "ambientCG",
+  "license": "CC0",
+  "attr": "ambientCG Bricks109A by ambientCG (https://ambientcg.com/a/Bricks109A), CC0",
+  "date": "2026-12-02",
+  "tags": [
+    "texture",
+    "ambientcg",
+    "pbr",
+    "cc0",
+    "1k"
+  ],
+  "preview": "preview.png",
+  "notes": "ambientCG 1K-JPG PBR 텍스처 zip. 라이선스 CC0 (ambientcg.com/license). 5MB 초과로 Releases에 올림.",
+  "zip": "ambientcg-bricks109a.zip",
+  "file": "release:pack-ambientcg-bricks109a/ambientcg-bricks109a.zip",
+  "kind": "3D 모델"
+}
