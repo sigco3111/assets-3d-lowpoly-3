@@ -1,0 +1,110 @@
+name: Collect Drive Pack
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Pack slug (e.g. toon-shooter-game-kit)
+        required: true
+      pack_name:
+        description: Pack display name
+        required: true
+      drive_url:
+        description: Google Drive folder URL
+        required: true
+      source_url:
+        description: Quaternius pack page URL
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: pip install gdown pillow
+
+      - name: Download, check size, and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLUG: ${{ inputs.slug }}
+          PACK_NAME: ${{ inputs.pack_name }}
+          DRIVE_URL: ${{ inputs.drive_url }}
+          SOURCE_URL: ${{ inputs.source_url }}
+        run: |
+          python3 - << 'EOF'
+          import os, glob, json, shutil, zipfile, subprocess
+          from PIL import Image
+
+          slug = os.environ["SLUG"].strip()
+          pack_name = os.environ["PACK_NAME"].strip()
+          drive_url = os.environ["DRIVE_URL"].strip()
+          source_url = os.environ["SOURCE_URL"].strip()
+
+          dl_dir = "/tmp/dl_pack"
+          os.makedirs(dl_dir, exist_ok=True)
+          subprocess.run(["gdown", "--folder", drive_url, "-O", dl_dir], check=True)
+
+          imgs = []
+          for ext in ("*.png", "*.jpg", "*.jpeg", "*.webp"):
+              imgs.extend(glob.glob(os.path.join(dl_dir, "**", ext), recursive=True))
+          imgs.sort(key=lambda p: (0 if "preview" in os.path.basename(p).lower() else 1, len(p)))
+          if not imgs:
+              raise RuntimeError("No preview image found")
+
+          os.makedirs(slug, exist_ok=True)
+          preview_out = os.path.join(slug, "preview.png")
+          im = Image.open(imgs[0]).convert("RGB")
+          im.save(preview_out, "PNG", optimize=True)
+          while os.path.getsize(preview_out) > 1024 * 1024:
+              w, h = im.size
+              im = im.resize((int(w * 0.8), int(h * 0.8)), Image.LANCZOS)
+              im.save(preview_out, "PNG", optimize=True)
+
+          zip_name = f"{slug}.zip"
+          zip_path = f"/tmp/{zip_name}"
+          with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
+              for root, _, files in os.walk(dl_dir):
+                  for f in files:
+                      fp = os.path.join(root, f)
+                      zf.write(fp, os.path.relpath(fp, dl_dir))
+
+          size_bytes = os.path.getsize(zip_path)
+          size_mb = size_bytes / (1024 * 1024)
+          print(f"ZIP_SIZE_MB={size_mb:.2f}")
+
+          if size_bytes > 25 * 1024 * 1024:
+              print(f"SKIPPED_OVER_25MB: {size_mb:.2f}MB")
+              shutil.rmtree(slug, ignore_errors=True)
+              raise SystemExit(0)
+
+          if size_bytes <= 5 * 1024 * 1024:
+              shutil.copy2(zip_path, os.path.join(slug, zip_name))
+              file_ref = f"{slug}/{zip_name}"
+          else:
+              tag = f"pack-{slug}"
+              subprocess.run(["gh", "release", "create", tag, zip_path, "--title", pack_name, "--notes", source_url], check=False)
+              subprocess.run(["gh", "release", "upload", tag, zip_path, "--clobber"], check=True)
+              file_ref = f"release:{tag}/{zip_name}"
+
+          meta = {
+              "name": pack_name,
+              "author": "Quaternius",
+              "license": "CC0",
+              "source_url": source_url,
+              "file": file_ref,
+              "category": "3d-lowpoly"
+          }
+          with open(os.path.join(slug, "meta.json"), "w", encoding="utf-8") as f:
+              json.dump(meta, f, ensure_ascii=False, indent=2)
+
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "add", slug], check=True)
+          subprocess.run(["git", "commit", "-m", f"Add {pack_name}"], check=True)
+          subprocess.run(["git", "push"], check=True)
+          EOF
