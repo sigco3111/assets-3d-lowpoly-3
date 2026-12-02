@@ -1,0 +1,67 @@
+name: process-incoming
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: Build packs from incoming zips
+        env:
+          GITHUB_REPOSITORY_NAME: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import glob, io, json, os, shutil, subprocess, zipfile
+          from PIL import Image
+          PACKS = {
+            "toon-shooter-game-kit": ("Toon Shooter Game Kit", "https://quaternius.com/packs/toonshootergamekit.html", "toon shooter"),
+            "animated-woman-pack": ("Animated Woman Pack", "https://quaternius.com/packs/animatedwoman.html", "woman animated"),
+            "animated-tanks-pack": ("Animated Tanks Pack", "https://quaternius.com/packs/animatedtanks.html", "tank pack"),
+          }
+          for z in sorted(glob.glob("incoming/*.zip")):
+              low = os.path.basename(z).lower()
+              hit = [s for s, v in PACKS.items() if v[2] in low]
+              if len(hit) != 1:
+                  print("UNMAPPED", z); continue
+              slug = hit[0]; name, url, _ = PACKS[slug]
+              size = os.path.getsize(z)
+              if size > 25 * 1024 * 1024:
+                  print("OVER25", slug, size); continue
+              zf = zipfile.ZipFile(z)
+              prev = [n for n in zf.namelist() if os.path.basename(n).lower().startswith("preview") and n.lower().endswith((".png",".jpg",".jpeg"))]
+              if not prev:
+                  print("NO-PREVIEW", slug); continue
+              os.makedirs(slug, exist_ok=True)
+              im = Image.open(io.BytesIO(zf.read(prev[0]))).convert("RGBA")
+              for side in (1024, 512, 256):
+                  im2 = im.copy(); im2.thumbnail((side, side)); im2.save(f"{slug}/preview.png", optimize=True)
+                  if os.path.getsize(f"{slug}/preview.png") <= 1024 * 1024: break
+              else:
+                  print("PREVIEW-TOO-LARGE", slug); continue
+              meta = {"name": name, "url": url, "author": "Quaternius", "license": "CC0", "attr": "Quaternius (quaternius.com), CC0", "date": "2026-12-02", "tags": ["low-poly","3d","game-asset"], "preview": "preview.png", "notes": "Quaternius CC0 pack", "zip": slug + ".zip"}
+              if size > 5 * 1024 * 1024:
+                  tag = slug + "-v1"
+                  shutil.copy(z, f"/tmp/{slug}.zip")
+                  subprocess.run(["gh","release","create",tag,f"/tmp/{slug}.zip","--repo",os.environ["GITHUB_REPOSITORY_NAME"],"--title",name,"--notes","Quaternius CC0"], check=True)
+                  meta["file"] = f"release:{tag}/{slug}.zip"
+              else:
+                  shutil.copy(z, f"{slug}/{slug}.zip")
+                  meta["file"] = f"{slug}.zip"
+              json.dump(meta, open(f"{slug}/meta.json","w",encoding="utf-8"), ensure_ascii=False, indent=2)
+              os.remove(z)
+              print("BUILT", slug, size)
+          PY
+      - name: Commit and clean incoming
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git diff --cached --quiet || (git commit -m "Add Quaternius CC0 packs" && git push)
