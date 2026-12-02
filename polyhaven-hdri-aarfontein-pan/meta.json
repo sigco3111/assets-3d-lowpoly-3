@@ -1,0 +1,20 @@
+{
+  "name": "Poly Haven HDRI aarfontein pan",
+  "url": "https://polyhaven.com/a/aarfontein_pan",
+  "author": "Poly Haven",
+  "license": "CC0",
+  "attr": "Poly Haven HDRI aarfontein pan (https://polyhaven.com/a/aarfontein_pan), Poly Haven, CC0",
+  "date": "2026-12-02",
+  "tags": [
+    "hdri",
+    "environment",
+    "polyhaven",
+    "cc0",
+    "1k"
+  ],
+  "preview": "preview.png",
+  "notes": "Poly Haven 1K HDR 환경맵 (CC0, polyhaven.com/license). 1K .hdr 원본 그대로.",
+  "zip": "aarfontein_pan_1k.hdr",
+  "file": "polyhaven-hdri-aarfontein-pan/aarfontein_pan_1k.hdr",
+  "kind": "HDRI"
+}
