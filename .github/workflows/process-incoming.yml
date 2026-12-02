@@ -13,6 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pillow
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Build packs from incoming zips
         env:
           GITHUB_REPOSITORY_NAME: ${{ github.repository }}
