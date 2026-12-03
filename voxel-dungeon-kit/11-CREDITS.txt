@@ -1,0 +1,3 @@
+Voxel Dungeon Kit (Free Core) by ZaddyFi (zaddy99999)
+Source: https://zaddyfi.itch.io/dungeon-kit
+License: CC0 (credit optional)

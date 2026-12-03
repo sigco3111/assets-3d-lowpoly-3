@@ -1,0 +1,13 @@
+{
+ "name": "Voxel Dungeon Kit (Free Core)",
+ "file": "voxel-dungeon-kit/voxel-dungeon-kit.zip",
+ "zip": "voxel-dungeon-kit.zip",
+ "preview": "preview.png",
+ "url": "https://zaddyfi.itch.io/dungeon-kit",
+ "license": "CC0",
+ "author": "ZaddyFi (zaddy99999)",
+ "tags": "3d,voxel,dungeon,modular,props,walls,floors,glb,fbx,obj,itchio",
+ "attr": "optional: ZaddyFi (zaddy99999)",
+ "date": "2026-12-03",
+ "notes": "복셀 던전 모듈 139종(GLB/FBX/OBJ/VOX). zip 안 LICENSE.txt CC0 1.0 원문 포함 확인. od-defense 전투 필드 소품으로 일부 사용 중"
+}
