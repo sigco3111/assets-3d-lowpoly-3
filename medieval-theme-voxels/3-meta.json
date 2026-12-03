@@ -1,0 +1,13 @@
+{
+ "name": "Medieval Theme Voxels",
+ "file": "medieval-theme-voxels/medieval-theme-voxels.zip",
+ "zip": "medieval-theme-voxels.zip",
+ "preview": "preview.png",
+ "url": "https://opengameart.org/content/medieval-theme-voxels-asset-pack",
+ "license": "CC0",
+ "author": "FuzzyManStudios",
+ "tags": "3d,voxel,magickavoxel,medieval,furniture,props,opengameart",
+ "attr": "optional: FuzzyManStudios",
+ "date": "2026-12-03",
+ "notes": "MagicaVoxel .vox 363종(단일 Models.vox, 오브젝트 분리됨). 출처 페이지 License(s) CC0 확인. .vox는 MagicaVoxel로 OBJ 변환 필요. od-defense에서 363종 분할·썸네일화 검증"
+}
