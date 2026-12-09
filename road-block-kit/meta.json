@@ -1,0 +1,14 @@
+{
+  "name": "Road Block Kit",
+  "file": "release:road-block-kit-v1/road-block-kit.zip",
+  "zip": "road-block-kit.zip",
+  "preview": "preview.png",
+  "url": "https://kenney.nl/assets/road-block-kit",
+  "license": "CC0",
+  "author": "Kenney",
+  "tags": "3d,kenney,low-poly,game-asset",
+  "attr": "optional: Kenney (kenney.nl)",
+  "date": "2026-12-09",
+  "notes": "Kenney CC0 3D pack, model files 951 (GLB/FBX/OBJ etc. as in zip). Source page states CC0; zip license file kept inside zip.",
+  "kind": "pack"
+}
