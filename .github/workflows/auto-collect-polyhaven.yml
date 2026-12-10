@@ -12,6 +12,9 @@ on:
         required: false
         type: string
         default: "10"
+  push:
+    paths:
+      - "triggers/polyhaven.txt"
   schedule:
     - cron: "17 3,9,15,21 * * *"
 concurrency:
@@ -45,6 +48,12 @@ jobs:
               return subprocess.run(['bash', '-c', c], capture_output=True, text=True)
           dry = os.environ.get('DRY', 'false') == 'true'
           maxp = int(os.environ.get('MAXP') or '10')
+          if os.environ.get('GITHUB_EVENT_NAME') == 'push':
+              parts = open('triggers/polyhaven.txt').read().split()
+              dry = not (parts and parts[0] == 'run')
+              if len(parts) > 1 and parts[1].isdigit():
+                  maxp = int(parts[1])
+              print('push trigger:', parts, 'dry', dry, 'max', maxp)
           today = datetime.date.today().isoformat()
           try:
               size_kb = int(sh('gh api repos/' + os.environ.get('GITHUB_REPOSITORY', '') + ' --jq .size').stdout.strip())
