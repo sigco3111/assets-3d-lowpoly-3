@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Megaphone 01",
+  "file": "polyhaven-megaphone_01/polyhaven-megaphone_01.zip",
+  "zip": "polyhaven-megaphone_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/Megaphone_01",
+  "license": "CC0",
+  "author": "Ethan Simon-Law",
+  "tags": "3d,poly haven,cc0,props,electronics,tools,plastic,megaphone,device,audio",
+  "attr": "optional: Ethan Simon-Law (Poly Haven)",
+  "date": "2026-12-10",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 15814. Source page states CC0.",
+  "kind": "pack"
+}
