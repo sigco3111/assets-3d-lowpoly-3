@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven CheeseBox_01",
+  "file": "polyhaven-cheesebox_01/polyhaven-cheesebox_01.zip",
+  "zip": "polyhaven-cheesebox_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/CheeseBox_01",
+  "license": "CC0",
+  "author": "Gabriel Radić",
+  "tags": "3d,poly haven,cc0,props,containers,collection: the_shed,box,wood,storage,crate",
+  "attr": "optional: Gabriel Radić (Poly Haven)",
+  "date": "2026-12-10",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 884. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cash Register 01",
+  "file": "polyhaven-cashregister_01/polyhaven-cashregister_01.zip",
+  "zip": "polyhaven-cashregister_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/CashRegister_01",
+  "license": "CC0",
+  "author": "Joe Seabuhr",
+  "tags": "3d,poly haven,cc0,appliances,props,commercial,store,vintage,cash",
+  "attr": "optional: Joe Seabuhr (Poly Haven)",
+  "date": "2026-12-10",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 9927. Source page states CC0.",
+  "kind": "pack"
+}
