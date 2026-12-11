@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Boombox",
+  "file": "polyhaven-boombox/polyhaven-boombox.zip",
+  "zip": "polyhaven-boombox.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/boombox",
+  "license": "CC0",
+  "author": "Thomas Paul Mouilleron",
+  "tags": "3d,poly haven,cc0,appliances,electronics,collection: hidden_alley,loudspeaker,radio,cd player,stereo",
+  "attr": "optional: Thomas Paul Mouilleron (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 10168. Source page states CC0.",
+  "kind": "pack"
+}

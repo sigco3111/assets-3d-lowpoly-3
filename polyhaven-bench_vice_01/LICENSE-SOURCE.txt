@@ -1,0 +1,4 @@
+Source: https://polyhaven.com/a/bench_vice_01
+Author: Yann Kervran, Antanas Kep (Poly Haven)
+License: CC0 1.0 (Public Domain), stated on the source page
+Retrieved: 2026-12-11

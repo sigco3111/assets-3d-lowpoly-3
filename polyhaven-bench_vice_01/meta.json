@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bench Vice 01",
+  "file": "polyhaven-bench_vice_01/polyhaven-bench_vice_01.zip",
+  "zip": "polyhaven-bench_vice_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bench_vice_01",
+  "license": "CC0",
+  "author": "Yann Kervran, Antanas Kep",
+  "tags": "3d,poly haven,cc0,tools,industrial,rigged,workshop,garage,used,metal",
+  "attr": "optional: Yann Kervran, Antanas Kep (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2864. Source page states CC0.",
+  "kind": "pack"
+}

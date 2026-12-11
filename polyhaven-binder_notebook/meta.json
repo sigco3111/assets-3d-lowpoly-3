@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Binder Notebook",
+  "file": "polyhaven-binder_notebook/polyhaven-binder_notebook.zip",
+  "zip": "polyhaven-binder_notebook.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/binder_notebook",
+  "license": "CC0",
+  "author": "DaDrood",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,books,props,old,leather,vintage,worn",
+  "attr": "optional: DaDrood (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 18077. Source page states CC0.",
+  "kind": "pack"
+}

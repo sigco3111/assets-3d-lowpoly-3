@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Baseball Bat",
+  "file": "polyhaven-baseball_bat/polyhaven-baseball_bat.zip",
+  "zip": "polyhaven-baseball_bat.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/baseball_bat",
+  "license": "CC0",
+  "author": "Enrique Martín",
+  "tags": "3d,poly haven,cc0,props,collection: hidden_alley,game,sports,baseball,toy",
+  "attr": "optional: Enrique Martín (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2672. Source page states CC0.",
+  "kind": "pack"
+}

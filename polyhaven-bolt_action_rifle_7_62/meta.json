@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bolt Action Rifle 7.62",
+  "file": "release:polyhaven-bolt_action_rifle_7_62-v1/polyhaven-bolt_action_rifle_7_62.zip",
+  "zip": "polyhaven-bolt_action_rifle_7_62.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bolt_action_rifle_7_62",
+  "license": "CC0",
+  "author": "Mateusz Sadek",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,weapons,firearms,vintage,worn,old,weathered",
+  "attr": "optional: Mateusz Sadek (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 19985. Source page states CC0.",
+  "kind": "pack"
+}

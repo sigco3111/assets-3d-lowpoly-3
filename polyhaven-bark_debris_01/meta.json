@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bark Debris 01",
+  "file": "release:polyhaven-bark_debris_01-v1/polyhaven-bark_debris_01.zip",
+  "zip": "polyhaven-bark_debris_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bark_debris_01",
+  "license": "CC0",
+  "author": "Greg Zaal, Jenelle van Heerden",
+  "tags": "3d,poly haven,cc0,nature,ground cover,plants,karoo,desert,dry,dead tree",
+  "attr": "optional: Greg Zaal, Jenelle van Heerden (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 362632. Source page states CC0.",
+  "kind": "pack"
+}
