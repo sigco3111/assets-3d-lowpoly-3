@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bunsen Burner",
+  "file": "polyhaven-bunsen_burner/polyhaven-bunsen_burner.zip",
+  "zip": "polyhaven-bunsen_burner.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bunsen_burner",
+  "license": "CC0",
+  "author": "BKS",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,industrial,chemistry,lab,equipment,gas",
+  "attr": "optional: BKS (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 8434. Source page states CC0.",
+  "kind": "pack"
+}
