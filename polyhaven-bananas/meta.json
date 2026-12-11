@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bananas",
+  "file": "polyhaven-bananas/polyhaven-bananas.zip",
+  "zip": "polyhaven-bananas.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bananas",
+  "license": "CC0",
+  "author": "Alexander Shulha",
+  "tags": "3d,poly haven,cc0,food,collection: project_lighthouse,nature,banana bunch,yellow,single banana,ripe",
+  "attr": "optional: Alexander Shulha (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 46868. Source page states CC0.",
+  "kind": "pack"
+}

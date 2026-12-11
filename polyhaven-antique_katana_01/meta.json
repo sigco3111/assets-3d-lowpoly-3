@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Antique Katana 01",
+  "file": "polyhaven-antique_katana_01/polyhaven-antique_katana_01.zip",
+  "zip": "polyhaven-antique_katana_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/antique_katana_01",
+  "license": "CC0",
+  "author": "Tal Swicegood",
+  "tags": "3d,poly haven,cc0,props,antique,ninja,katana,sword",
+  "attr": "optional: Tal Swicegood (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 6670. Source page states CC0.",
+  "kind": "pack"
+}

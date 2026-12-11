@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ammo Box",
+  "file": "polyhaven-ammo_box/polyhaven-ammo_box.zip",
+  "zip": "polyhaven-ammo_box.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ammo_box",
+  "license": "CC0",
+  "author": "DanKit",
+  "tags": "3d,poly haven,cc0,industrial,tools,collection: project_lighthouse,old,vintage,antique,metal",
+  "attr": "optional: DanKit (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 4382. Source page states CC0.",
+  "kind": "pack"
+}
