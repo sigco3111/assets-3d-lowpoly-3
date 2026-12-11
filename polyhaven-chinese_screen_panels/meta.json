@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Chinese Screen Panels",
+  "file": "polyhaven-chinese_screen_panels/polyhaven-chinese_screen_panels.zip",
+  "zip": "polyhaven-chinese_screen_panels.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/chinese_screen_panels",
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "tags": "3d,poly haven,cc0,furniture,vintage,antique,old,wooden",
+  "attr": "optional: Kirill Sannikov (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 784. Source page states CC0.",
+  "kind": "pack"
+}

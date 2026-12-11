@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Chinese Sofa",
+  "file": "polyhaven-chinese_sofa/polyhaven-chinese_sofa.zip",
+  "zip": "polyhaven-chinese_sofa.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/chinese_sofa",
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "tags": "3d,poly haven,cc0,furniture,seating,vintage,antique,wooden,ornate",
+  "attr": "optional: Kirill Sannikov (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 704. Source page states CC0.",
+  "kind": "pack"
+}

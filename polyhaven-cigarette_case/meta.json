@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cigarette Case",
+  "file": "polyhaven-cigarette_case/polyhaven-cigarette_case.zip",
+  "zip": "polyhaven-cigarette_case.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cigarette_case",
+  "license": "CC0",
+  "author": "Michał Wiśniewski",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,cigarette pack,cigarette holder,metal tin,smoking",
+  "attr": "optional: Michał Wiśniewski (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 16912. Source page states CC0.",
+  "kind": "pack"
+}
