@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cannon 01",
+  "file": "polyhaven-cannon_01/polyhaven-cannon_01.zip",
+  "zip": "polyhaven-cannon_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cannon_01",
+  "license": "CC0",
+  "author": "Yann Kervran, James Ray Cock",
+  "tags": "3d,poly haven,cc0,props,rigged,collection: smugglers_cove,cannon,gun,gunpowder,pirates",
+  "attr": "optional: Yann Kervran, James Ray Cock (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 41444. Source page states CC0.",
+  "kind": "pack"
+}

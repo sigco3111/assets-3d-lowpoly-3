@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cement Bag",
+  "file": "polyhaven-cement_bag/polyhaven-cement_bag.zip",
+  "zip": "polyhaven-cement_bag.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cement_bag",
+  "license": "CC0",
+  "author": "PierreB3D",
+  "tags": "3d,poly haven,cc0,props,collection: project_lighthouse,industrial,warehouse,factory,building",
+  "attr": "optional: PierreB3D (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 844. Source page states CC0.",
+  "kind": "pack"
+}

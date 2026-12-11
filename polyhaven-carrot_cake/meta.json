@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Carrot Cake",
+  "file": "polyhaven-carrot_cake/polyhaven-carrot_cake.zip",
+  "zip": "polyhaven-carrot_cake.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/carrot_cake",
+  "license": "CC0",
+  "author": "Greg Zaal, James Ray Cock",
+  "tags": "3d,poly haven,cc0,food,props,baked goods,cake,carrot,food",
+  "attr": "optional: Greg Zaal, James Ray Cock (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 13790. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Chemistry Set",
+  "file": "polyhaven-chemistry_set/polyhaven-chemistry_set.zip",
+  "zip": "polyhaven-chemistry_set.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/chemistry_set",
+  "license": "CC0",
+  "author": "Jiří Ptáček",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,industrial,props,laboratory,science,chemistry,glassware",
+  "attr": "optional: Jiří Ptáček (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 41958. Source page states CC0.",
+  "kind": "pack"
+}

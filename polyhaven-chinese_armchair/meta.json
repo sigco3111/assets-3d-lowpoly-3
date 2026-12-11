@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Chinese Armchair",
+  "file": "polyhaven-chinese_armchair/polyhaven-chinese_armchair.zip",
+  "zip": "polyhaven-chinese_armchair.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/chinese_armchair",
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "tags": "3d,poly haven,cc0,furniture,seating,vintage,antique,ornate,chinese",
+  "attr": "optional: Kirill Sannikov (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2675. Source page states CC0.",
+  "kind": "pack"
+}

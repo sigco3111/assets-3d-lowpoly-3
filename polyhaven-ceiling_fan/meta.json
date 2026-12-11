@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ceiling Fan",
+  "file": "polyhaven-ceiling_fan/polyhaven-ceiling_fan.zip",
+  "zip": "polyhaven-ceiling_fan.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ceiling_fan",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,appliances,electronics,utility,ceiling,air circulation,ventilation",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-11",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 16356. Source page states CC0.",
+  "kind": "pack"
+}
