@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Digital Wrist Watch",
+  "file": "polyhaven-digital_wrist_watch/polyhaven-digital_wrist_watch.zip",
+  "zip": "polyhaven-digital_wrist_watch.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/digital_wrist_watch",
+  "license": "CC0",
+  "author": "Adrian C",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,electronics,vintage,seven segment display,casio style,retro digital",
+  "attr": "optional: Adrian C (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 10390. Source page states CC0.",
+  "kind": "pack"
+}

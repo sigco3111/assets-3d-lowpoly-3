@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Didelta Spinosa",
+  "file": "release:polyhaven-didelta_spinosa-v1/polyhaven-didelta_spinosa.zip",
+  "zip": "polyhaven-didelta_spinosa.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/didelta_spinosa",
+  "license": "CC0",
+  "author": "Jenelle van Heerden",
+  "tags": "3d,poly haven,cc0,plants,collection: namaqualand,green,dessert,shrub,leaves",
+  "attr": "optional: Jenelle van Heerden (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 694671. Source page states CC0.",
+  "kind": "pack"
+}
