@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Crowbar 01",
+  "file": "polyhaven-crowbar_01/polyhaven-crowbar_01.zip",
+  "zip": "polyhaven-crowbar_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/crowbar_01",
+  "license": "CC0",
+  "author": "Alexander Otterbeck",
+  "tags": "3d,poly haven,cc0,tools,industrial,props,metal,shed,workshop,garage",
+  "attr": "optional: Alexander Otterbeck (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2300. Source page states CC0.",
+  "kind": "pack"
+}

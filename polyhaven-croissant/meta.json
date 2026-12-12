@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Croissant",
+  "file": "polyhaven-croissant/polyhaven-croissant.zip",
+  "zip": "polyhaven-croissant.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/croissant",
+  "license": "CC0",
+  "author": "Greg Zaal, Dario Barresi",
+  "tags": "3d,poly haven,cc0,props,food,food,pastry,baked goods,french",
+  "attr": "optional: Greg Zaal, Dario Barresi (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 1990. Source page states CC0.",
+  "kind": "pack"
+}
