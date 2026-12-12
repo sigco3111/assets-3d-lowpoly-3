@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Fir Sapling",
+  "file": "release:polyhaven-fir_sapling-v1/polyhaven-fir_sapling.zip",
+  "zip": "polyhaven-fir_sapling.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/fir_sapling",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,trees,fir,sapling,small,tree",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 433021. Source page states CC0.",
+  "kind": "pack"
+}

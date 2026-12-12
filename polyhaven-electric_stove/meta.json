@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Electric Stove",
+  "file": "polyhaven-electric_stove/polyhaven-electric_stove.zip",
+  "zip": "polyhaven-electric_stove.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/electric_stove",
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "tags": "3d,poly haven,cc0,electronics,appliances,rigged,kitchen appliance,cooking equipment,stovetop,oven",
+  "attr": "optional: Kuutti Siitonen (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 13914. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dry Quiver Leaf",
+  "file": "polyhaven-dry_quiver_leaf/polyhaven-dry_quiver_leaf.zip",
+  "zip": "polyhaven-dry_quiver_leaf.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dry_quiver_leaf",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,ground cover,karoo,desert,south africa,dry",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 147596. Source page states CC0.",
+  "kind": "pack"
+}

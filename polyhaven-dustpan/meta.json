@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dustpan",
+  "file": "polyhaven-dustpan/polyhaven-dustpan.zip",
+  "zip": "polyhaven-dustpan.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dustpan",
+  "license": "CC0",
+  "author": "Balen",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,tools,garage,workshop,cleaning supplies,dusted",
+  "attr": "optional: Balen (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 4332. Source page states CC0.",
+  "kind": "pack"
+}

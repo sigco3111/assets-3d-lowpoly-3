@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Fire Alarm",
+  "file": "polyhaven-fire_alarm/polyhaven-fire_alarm.zip",
+  "zip": "polyhaven-fire_alarm.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/fire_alarm",
+  "license": "CC0",
+  "author": "Slinc",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,industrial,office,alarm,emergency,red,safety",
+  "attr": "optional: Slinc (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2705. Source page states CC0.",
+  "kind": "pack"
+}

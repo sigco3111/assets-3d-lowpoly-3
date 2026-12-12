@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Flower Empodium",
+  "file": "polyhaven-flower_empodium/polyhaven-flower_empodium.zip",
+  "zip": "polyhaven-flower_empodium.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/flower_empodium",
+  "license": "CC0",
+  "author": "Jenelle van Heerden, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,flowers,karoo,field,yellow,floral",
+  "attr": "optional: Jenelle van Heerden, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 5820. Source page states CC0.",
+  "kind": "pack"
+}

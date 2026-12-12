@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Filmstrip Projector 8mm",
+  "file": "polyhaven-filmstrip_projector_8mm/polyhaven-filmstrip_projector_8mm.zip",
+  "zip": "polyhaven-filmstrip_projector_8mm.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/filmstrip_projector_8mm",
+  "license": "CC0",
+  "author": "PeterM",
+  "tags": "3d,poly haven,cc0,electronics,appliances,collection: project_lighthouse,antique,vintage,old,retro",
+  "attr": "optional: PeterM (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 32697. Source page states CC0.",
+  "kind": "pack"
+}
