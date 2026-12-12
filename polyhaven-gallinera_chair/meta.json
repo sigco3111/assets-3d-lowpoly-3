@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Gallinera Chair",
+  "file": "polyhaven-gallinera_chair/polyhaven-gallinera_chair.zip",
+  "zip": "polyhaven-gallinera_chair.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/gallinera_chair",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,furniture,seating,vintage,antique,philippines,traditional",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 11560. Source page states CC0.",
+  "kind": "pack"
+}

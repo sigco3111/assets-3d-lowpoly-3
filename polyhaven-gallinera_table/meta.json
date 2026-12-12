@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Gallinera Table",
+  "file": "polyhaven-gallinera_table/polyhaven-gallinera_table.zip",
+  "zip": "polyhaven-gallinera_table.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/gallinera_table",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,furniture,table,vintage,antique,philippines,traditional",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 5528. Source page states CC0.",
+  "kind": "pack"
+}

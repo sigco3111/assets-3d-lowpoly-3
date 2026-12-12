@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Football",
+  "file": "polyhaven-football/polyhaven-football.zip",
+  "zip": "polyhaven-football.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/football",
+  "license": "CC0",
+  "author": "Amal Kumar",
+  "tags": "3d,poly haven,cc0,props,collection: the_shed,shed,toy,sport,soccer",
+  "attr": "optional: Amal Kumar (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 4296. Source page states CC0.",
+  "kind": "pack"
+}

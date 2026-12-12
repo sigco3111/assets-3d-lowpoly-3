@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Garden Gnome",
+  "file": "polyhaven-garden_gnome/polyhaven-garden_gnome.zip",
+  "zip": "polyhaven-garden_gnome.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/garden_gnome",
+  "license": "CC0",
+  "author": "Bhargav Kubal",
+  "tags": "3d,poly haven,cc0,decorative,collection: the_shed,shed,outdoor,garage,garden",
+  "attr": "optional: Bhargav Kubal (Poly Haven)",
+  "date": "2026-12-12",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 28858. Source page states CC0.",
+  "kind": "pack"
+}
