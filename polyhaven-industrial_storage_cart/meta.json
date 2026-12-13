@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Industrial Storage Cart",
+  "file": "polyhaven-industrial_storage_cart/polyhaven-industrial_storage_cart.zip",
+  "zip": "polyhaven-industrial_storage_cart.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/industrial_storage_cart",
+  "license": "CC0",
+  "author": "Jule Bielitz",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,table,furniture,old,metal,steel,container",
+  "attr": "optional: Jule Bielitz (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 18902. Source page states CC0.",
+  "kind": "pack"
+}

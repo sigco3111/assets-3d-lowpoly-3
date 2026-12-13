@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Large Castle Door",
+  "file": "polyhaven-large_castle_door/polyhaven-large_castle_door.zip",
+  "zip": "polyhaven-large_castle_door.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/large_castle_door",
+  "license": "CC0",
+  "author": "Tina",
+  "tags": "3d,poly haven,cc0,structures,buildings,collection: hidden_alley,fort,castle,gate,door",
+  "attr": "optional: Tina (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 12640. Source page states CC0.",
+  "kind": "pack"
+}

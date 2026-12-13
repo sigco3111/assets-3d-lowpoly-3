@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Industrial Caged Sconce",
+  "file": "polyhaven-industrial_caged_sconce/polyhaven-industrial_caged_sconce.zip",
+  "zip": "polyhaven-industrial_caged_sconce.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/industrial_caged_sconce",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,lighting,industrial,caged lamp,pipe fixture,guarded light,utility lighting",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 26576. Source page states CC0.",
+  "kind": "pack"
+}

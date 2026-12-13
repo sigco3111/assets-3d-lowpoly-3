@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Industrial Microscope",
+  "file": "polyhaven-industrial_microscope/polyhaven-industrial_microscope.zip",
+  "zip": "polyhaven-industrial_microscope.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/industrial_microscope",
+  "license": "CC0",
+  "author": "Lukas Walzer",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,industrial,tools,lab,laboratory,science,testing",
+  "attr": "optional: Lukas Walzer (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 16598. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Lambis Shell",
+  "file": "polyhaven-lambis_shell/polyhaven-lambis_shell.zip",
+  "zip": "polyhaven-lambis_shell.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/lambis_shell",
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "tags": "3d,poly haven,cc0,decorative,nature,shell,beach,shore,shoreline",
+  "attr": "optional: Kuutti Siitonen (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 12498. Source page states CC0.",
+  "kind": "pack"
+}
