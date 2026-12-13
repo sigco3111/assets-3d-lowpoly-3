@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Hand Truck",
+  "file": "polyhaven-hand_truck/polyhaven-hand_truck.zip",
+  "zip": "polyhaven-hand_truck.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/hand_truck",
+  "license": "CC0",
+  "author": "Mutanzom3D",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,industrial,props,dolly,sack truck,warehouse equipment,load carrier",
+  "attr": "optional: Mutanzom3D (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 13220. Source page states CC0.",
+  "kind": "pack"
+}
