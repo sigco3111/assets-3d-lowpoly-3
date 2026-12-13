@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Medical Box",
+  "file": "polyhaven-medical_box/polyhaven-medical_box.zip",
+  "zip": "polyhaven-medical_box.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/medical_box",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,containers,worn,metal,green,medical",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 3718. Source page states CC0.",
+  "kind": "pack"
+}

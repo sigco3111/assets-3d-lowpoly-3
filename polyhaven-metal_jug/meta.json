@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Metal Jug",
+  "file": "polyhaven-metal_jug/polyhaven-metal_jug.zip",
+  "zip": "polyhaven-metal_jug.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/metal_jug",
+  "license": "CC0",
+  "author": "Anzor Lezhava",
+  "tags": "3d,poly haven,cc0,containers,decorative,vases,milk jug,metal,vase,farmhouse",
+  "attr": "optional: Anzor Lezhava (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 6040. Source page states CC0.",
+  "kind": "pack"
+}

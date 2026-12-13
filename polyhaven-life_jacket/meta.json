@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Life Jacket",
+  "file": "polyhaven-life_jacket/polyhaven-life_jacket.zip",
+  "zip": "polyhaven-life_jacket.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/life_jacket",
+  "license": "CC0",
+  "author": "PierreB3D",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,flotation device,life preserver,ocean,boat",
+  "attr": "optional: PierreB3D (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 8968. Source page states CC0.",
+  "kind": "pack"
+}

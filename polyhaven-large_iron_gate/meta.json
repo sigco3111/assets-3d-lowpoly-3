@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Large Iron Gate",
+  "file": "polyhaven-large_iron_gate/polyhaven-large_iron_gate.zip",
+  "zip": "polyhaven-large_iron_gate.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/large_iron_gate",
+  "license": "CC0",
+  "author": "Josh Dean",
+  "tags": "3d,poly haven,cc0,structures,buildings,collection: hidden_alley,gate,entrance,drive way,cast iron",
+  "attr": "optional: Josh Dean (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 38140. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Metal Jerrycan",
+  "file": "polyhaven-metal_jerrycan/polyhaven-metal_jerrycan.zip",
+  "zip": "polyhaven-metal_jerrycan.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/metal_jerrycan",
+  "license": "CC0",
+  "author": "Sean Buckley",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,containers,old,worn,rusted,petrol",
+  "attr": "optional: Sean Buckley (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 20022. Source page states CC0.",
+  "kind": "pack"
+}

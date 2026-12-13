@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Machete",
+  "file": "polyhaven-machete/polyhaven-machete.zip",
+  "zip": "polyhaven-machete.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/machete",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,props,collection: the_shed,weapon,knife,iron,steel",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 3032. Source page states CC0.",
+  "kind": "pack"
+}

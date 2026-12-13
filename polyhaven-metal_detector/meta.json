@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Metal Detector",
+  "file": "polyhaven-metal_detector/polyhaven-metal_detector.zip",
+  "zip": "polyhaven-metal_detector.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/metal_detector",
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "tags": "3d,poly haven,cc0,props,electronics,detector,exploration,adventure,treasure",
+  "attr": "optional: Kuutti Siitonen (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 15518. Source page states CC0.",
+  "kind": "pack"
+}

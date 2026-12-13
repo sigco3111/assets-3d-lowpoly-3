@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Lifebuoy",
+  "file": "polyhaven-lifebuoy/polyhaven-lifebuoy.zip",
+  "zip": "polyhaven-lifebuoy.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/lifebuoy",
+  "license": "CC0",
+  "author": "Hank Kaamura",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,wall decoration,industrial,weathered,safety,lifering,marine",
+  "attr": "optional: Hank Kaamura (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 10728. Source page states CC0.",
+  "kind": "pack"
+}
