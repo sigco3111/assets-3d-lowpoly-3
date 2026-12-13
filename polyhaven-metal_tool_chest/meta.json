@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Metal Tool Chest",
+  "file": "polyhaven-metal_tool_chest/polyhaven-metal_tool_chest.zip",
+  "zip": "polyhaven-metal_tool_chest.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/metal_tool_chest",
+  "license": "CC0",
+  "author": "Yann Kervran, John Hutcheson",
+  "tags": "3d,poly haven,cc0,props,tools,industrial,old,metal,garage,workshop",
+  "attr": "optional: Yann Kervran, John Hutcheson (Poly Haven)",
+  "date": "2026-12-13",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 14576. Source page states CC0.",
+  "kind": "pack"
+}
