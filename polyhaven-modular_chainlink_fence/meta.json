@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Chainlink Fence",
+  "file": "polyhaven-modular_chainlink_fence/polyhaven-modular_chainlink_fence.zip",
+  "zip": "polyhaven-modular_chainlink_fence.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_chainlink_fence",
+  "license": "CC0",
+  "author": "James Ray Cock, Amal Kumar",
+  "tags": "3d,poly haven,cc0,structures,industrial,buildings,infrastructure,city,urban,fencing",
+  "attr": "optional: James Ray Cock, Amal Kumar (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 89232. Source page states CC0.",
+  "kind": "pack"
+}

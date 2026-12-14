@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Fort 01",
+  "file": "release:polyhaven-modular_fort_01-v1/polyhaven-modular_fort_01.zip",
+  "zip": "polyhaven-modular_fort_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_fort_01",
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "tags": "3d,poly haven,cc0,structures,buildings,collection: smugglers_cove,fort,modular,old,colonial",
+  "attr": "optional: Rico Cilliers (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 28218. Source page states CC0.",
+  "kind": "pack"
+}

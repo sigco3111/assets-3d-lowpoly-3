@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Metal Gutter",
+  "file": "polyhaven-modular_metal_gutter/polyhaven-modular_metal_gutter.zip",
+  "zip": "polyhaven-modular_metal_gutter.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_metal_gutter",
+  "license": "CC0",
+  "author": "Maxim Domnin",
+  "tags": "3d,poly haven,cc0,industrial,structures,buildings,drain,roof,downspout,rainwater",
+  "attr": "optional: Maxim Domnin (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 16490. Source page states CC0.",
+  "kind": "pack"
+}

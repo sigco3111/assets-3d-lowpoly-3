@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Street Seating",
+  "file": "release:polyhaven-modular_street_seating-v1/polyhaven-modular_street_seating.zip",
+  "zip": "polyhaven-modular_street_seating.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_street_seating",
+  "license": "CC0",
+  "author": "Stuart Attenborrow",
+  "tags": "3d,poly haven,cc0,furniture,seating,collection: hidden_alley,chair,outdoor,urban,cityscape",
+  "attr": "optional: Stuart Attenborrow (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 25156. Source page states CC0.",
+  "kind": "pack"
+}

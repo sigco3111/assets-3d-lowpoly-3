@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Fire Escape",
+  "file": "polyhaven-modular_fire_escape/polyhaven-modular_fire_escape.zip",
+  "zip": "polyhaven-modular_fire_escape.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_fire_escape",
+  "license": "CC0",
+  "author": "Juniix",
+  "tags": "3d,poly haven,cc0,industrial,structures,collection: hidden_alley,modular,pieces,emergency,building",
+  "attr": "optional: Juniix (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 11322. Source page states CC0.",
+  "kind": "pack"
+}

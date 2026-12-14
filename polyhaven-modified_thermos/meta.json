@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modified Thermos",
+  "file": "polyhaven-modified_thermos/polyhaven-modified_thermos.zip",
+  "zip": "polyhaven-modified_thermos.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modified_thermos",
+  "license": "CC0",
+  "author": "Alex Weber",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,containers,insulated flask,thermos jug,survival gear,camping flask",
+  "attr": "optional: Alex Weber (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 11576. Source page states CC0.",
+  "kind": "pack"
+}

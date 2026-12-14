@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Urban Apartments Facade",
+  "file": "release:polyhaven-modular_urban_apartments_facade-v1/polyhaven-modular_urban_apartments_facade.zip",
+  "zip": "polyhaven-modular_urban_apartments_facade.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_urban_apartments_facade",
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "tags": "3d,poly haven,cc0,collection: hidden_alley,structures,buildings,building,urban,modular,contemporary",
+  "attr": "optional: James Ray Cock (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 118215. Source page states CC0.",
+  "kind": "pack"
+}

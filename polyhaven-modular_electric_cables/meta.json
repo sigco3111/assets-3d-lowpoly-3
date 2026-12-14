@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Modular Electric Cables",
+  "file": "polyhaven-modular_electric_cables/polyhaven-modular_electric_cables.zip",
+  "zip": "polyhaven-modular_electric_cables.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/modular_electric_cables",
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "tags": "3d,poly haven,cc0,industrial,wiring,connectors,power supply,components",
+  "attr": "optional: Kuutti Siitonen (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 42078. Source page states CC0.",
+  "kind": "pack"
+}
