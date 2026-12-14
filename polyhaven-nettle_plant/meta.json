@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Nettle Plant",
+  "file": "polyhaven-nettle_plant/polyhaven-nettle_plant.zip",
+  "zip": "polyhaven-nettle_plant.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/nettle_plant",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,ground cover,nettle,plant,green,nature",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 46195. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Mounted Fluorescent Lights",
+  "file": "polyhaven-mounted_fluorescent_lights/polyhaven-mounted_fluorescent_lights.zip",
+  "zip": "polyhaven-mounted_fluorescent_lights.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/mounted_fluorescent_lights",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,lighting,industrial,workshop,fluorescent_tube,utility_lighting,garage_light",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 17820. Source page states CC0.",
+  "kind": "pack"
+}

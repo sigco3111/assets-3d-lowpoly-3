@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ocean Buoy",
+  "file": "polyhaven-ocean_buoy/polyhaven-ocean_buoy.zip",
+  "zip": "polyhaven-ocean_buoy.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ocean_buoy",
+  "license": "CC0",
+  "author": "Mateusz Sadek",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,marine buoy,light beacon,maritime,ship",
+  "attr": "optional: Mateusz Sadek (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 12240. Source page states CC0.",
+  "kind": "pack"
+}

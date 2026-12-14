@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Mousetrap",
+  "file": "polyhaven-mousetrap/polyhaven-mousetrap.zip",
+  "zip": "polyhaven-mousetrap.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/mousetrap",
+  "license": "CC0",
+  "author": "GreenPixel",
+  "tags": "3d,poly haven,cc0,props,wood,old,trap,rat",
+  "attr": "optional: GreenPixel (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 5136. Source page states CC0.",
+  "kind": "pack"
+}

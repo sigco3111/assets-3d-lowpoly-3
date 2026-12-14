@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Mountainside",
+  "file": "release:polyhaven-mountainside-v1/polyhaven-mountainside.zip",
+  "zip": "polyhaven-mountainside.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/mountainside",
+  "license": "CC0",
+  "author": "Dario Barresi, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,rocks,collection: verdant_trail,cliff,rock face,formation,landscape",
+  "attr": "optional: Dario Barresi, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 287755. Source page states CC0.",
+  "kind": "pack"
+}
