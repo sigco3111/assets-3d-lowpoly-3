@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Painted Wooden Bench",
+  "file": "polyhaven-painted_wooden_bench/polyhaven-painted_wooden_bench.zip",
+  "zip": "polyhaven-painted_wooden_bench.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/painted_wooden_bench",
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "tags": "3d,poly haven,cc0,furniture,seating,vintage,old,wooden,worn",
+  "attr": "optional: Kirill Sannikov (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 630. Source page states CC0.",
+  "kind": "pack"
+}

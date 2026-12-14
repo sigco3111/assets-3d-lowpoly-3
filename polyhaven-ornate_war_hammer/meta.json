@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ornate War Hammer",
+  "file": "polyhaven-ornate_war_hammer/polyhaven-ornate_war_hammer.zip",
+  "zip": "polyhaven-ornate_war_hammer.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ornate_war_hammer",
+  "license": "CC0",
+  "author": "James Ray Cock, Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,props,weapon,fantasy,battle,combat",
+  "attr": "optional: James Ray Cock, Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-14",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 5192. Source page states CC0.",
+  "kind": "pack"
+}
